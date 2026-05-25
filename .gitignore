@@ -1,0 +1,66 @@
+/models
+/.claude
+presentation.html
+proyecto_gazebo_vla.docx
+
+# --- ROS 2 / colcon workspace ---
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+**/build/
+**/install/
+**/log/
+
+# Artefactos de paquetes Python dentro del workspace
+**/*.egg-info/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# --- Python / venv ---
+.venv/
+venv/
+env/
+.python-version
+pip-wheel-metadata/
+
+# --- Cachés de modelos / pesos (pueden ser GB) ---
+.cache/
+.hf_cache/
+huggingface/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# --- Gazebo / ROS runtime ---
+.gazebo/
+*.world.bak
+*.sdf.bak
+*.urdf.bak
+
+# --- Logs ---
+*.log
+/tmp/gzserver_warmup.log
+
+# --- Editores / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Sistema operativo ---
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Office / temporales ---
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
